@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Art du Rendez-Vous — Café · Bar · Maison</title>
+    <meta
+      name="description"
+      content="Art du Rendez-Vous, café-bar au cœur de la ville depuis 1998. Torréfaction maison, bières belges, vins au verre et une carte qui se feuillette."
+    />
+    <meta name="theme-color" content="#071a12" />
+    <link rel="icon" href="/img/icon.png" />
+    <script src="/vendor/live2dcubismcore.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@200;300;400;500&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <a class="skip" href="#views">Aller au contenu</a>
+
+    <header class="nav" id="nav">
+      <a class="brand" href="#/accueil" aria-label="Art du Rendez-Vous, accueil">
+        <span class="crest" aria-hidden="true">
+          <svg viewBox="0 0 44 48" fill="none">
+            <path d="M22 3c6 4.6 12 6.4 17 6.6v15.6C39 34 32 41.4 22 46 12 41.4 5 34 5 25.2V9.6C10 9.4 16 7.6 22 3Z" stroke="currentColor" stroke-width="1.2" />
+            <path d="M14.6 19.4h11.2a3.6 3.6 0 0 1 0 7.2h-1.1" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" />
+            <path d="M14.2 19h10.6v7.4a5.3 5.3 0 0 1-10.6 0V19Z" stroke="currentColor" stroke-width="1.2" />
+            <path d="M17.6 15.4c-1.4-1.6.8-2.4.2-4M21.4 15c-1.4-1.8.9-2.6.3-4.4" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" />
+            <path d="M15.6 33.2h12.8" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span class="brand-word">
+          <strong>Art du Rendez-Vous</strong>
+          <em>Café · Bar · Maison</em>
+        </span>
+      </a>
+
+      <nav class="tabs" aria-label="Navigation principale">
+        <a href="#/accueil" data-tab="accueil"><span>Accueil</span></a>
+        <a href="#/carte" data-tab="carte"><span>La Carte</span></a>
+        <a href="#/hotesse" data-tab="hotesse"><span>Hôtesse</span></a>
+        <a href="#/visite" data-tab="visite"><span>Visite</span></a>
+        <i class="tab-pill" aria-hidden="true"></i>
+      </nav>
+
+      <div class="nav-side">
+        <span class="chip" id="openChip"><i></i><b>Ouvert</b><span>jusqu’à 22:00</span></span>
+        <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <div class="sheet" id="sheet" hidden>
+      <nav class="sheet-nav" aria-label="Menu mobile">
+        <a href="#/accueil" data-tab="accueil"><span>01</span>Accueil</a>
+        <a href="#/carte" data-tab="carte"><span>02</span>La Carte</a>
+        <a href="#/hotesse" data-tab="hotesse"><span>03</span>Hôtesse</a>
+        <a href="#/visite" data-tab="visite"><span>04</span>Visite</a>
+      </nav>
+      <p class="sheet-foot">Place du Rendez-Vous, 12 · tous les jours dès 07:30</p>
+    </div>
+
+    <canvas id="ambient" aria-hidden="true"></canvas>
+
+    <main id="views" tabindex="-1"></main>
+
+    <div class="curtain" id="curtain" aria-hidden="true"></div>
+
+    <div class="boot" id="boot">
+      <div class="boot-word">Art du<br />Rendez-Vous</div>
+      <div class="boot-bar"><i></i></div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
